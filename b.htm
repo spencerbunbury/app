@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Store X</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🚀 Elite Store X</h1>
+    <nav>
+      <a href="pricing.html">Pricing</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>All Stores</h2>
+    <div id="storeList" class="grid"></div>
+  </main>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+store.html (Store page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store - Elite Store X</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <a href="index.html">← All Stores</a>
+    <h1 id="storeName"></h1>
+  </header>
+
+  <main>
+    <div id="productList" class="grid"></div>
+  </main>
+</div>
+
+<script src="js/store.js"></script>
+</body>
+</html>
+product.html (Product detail)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product - Elite Store X</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <a href="#" onclick="history.back()">← Back</a>
+  <h1 id="productName"></h1>
+  <p id="productDesc"></p>
+  <p id="productPrice"></p>
+  <button id="buyBtn">Buy Now</button>
+</div>
+
+<script src="js/product.js"></script>
+</body>
+</html>
+dashboard.html (Admin)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Elite Store X</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📊 Dashboard</h1>
+    <a href="index.html">Home</a>
+  </header>
+
+  <main>
+    <h2>Your Stores</h2>
+    <div id="dashboardStores" class="grid"></div>
+
+    <h2>Orders</h2>
+    <div id="dashboardOrders"></div>
+  </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
+
